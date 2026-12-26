@@ -43,3 +43,6 @@ Tablo dosyası: `outputs/sonuclar.csv`
 2. Model yalnızca üç türü tanır; başka bir çiçeğin ölçüleri girilse de bu üç türden birini seçer.
 3. Arayüz girdileri denetlemez; negatif veya gerçek dışı ölçüler için de tahmin üretir.
 4. `share=True` bağlantısı geçicidir ve Colab oturumu kapanınca çalışmaz.
+
+## Notlar
+Ne denediğim, ne yanlış gittiği ve nasıl düzelttiğim: [NOTLAR.md](NOTLAR.md)
